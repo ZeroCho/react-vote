@@ -59,7 +59,7 @@ const defaultProps = {
   },
   styles: {},
 };
-exports.reactVoteDefaultProps = defaultProps;
+export { defaultProps as reactVoteDefaultProps };
 
 class ReactVote extends Component {
   static propTypes = {

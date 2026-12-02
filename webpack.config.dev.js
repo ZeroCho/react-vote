@@ -43,7 +43,7 @@ module.exports = {
   module: { rules },
   plugins: [new webpack.HotModuleReplacementPlugin()],
   devServer: {
-    contentBase: path.join(__dirname, 'dev'),
+    static: { directory: path.join(__dirname, 'dev') },
     port: 9001,
     hot: true,
   },
